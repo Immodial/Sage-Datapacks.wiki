@@ -1,0 +1,12 @@
+= Frostbite =
+<b>Frostbite adds an in-depth temperature system to make the game more cozy (and dangerous).</b>
+
+There are a few ways to change temperature:
+* [[Frostbite:Blocks|Block Temperatures]]
+* [[Frostbite:Food|Food Temperatures]]
+* [[Frostbite:Biomes|Biome Temperatures]]
+
+And make sure to be wary of the effects!
+* [[Frostbite:Hypothermia|Hypothermia]]
+* [[Frostbite:Hyperthermia|Hyperthermia]]
+* [[Frostbite:Wetness|Wetness]]
