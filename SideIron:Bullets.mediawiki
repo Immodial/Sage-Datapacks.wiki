@@ -5,6 +5,12 @@ Bullets are generally the fastest ammo to load, the least expensive, and deal mo
 | colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet.png|width=240px|alt=Basic Bullet]]
 <div align="center"><h3>Revolver</h3></div>
 |-
+| Blocks per Second || 24
+|-
+| Max Range || 96 Blocks
+|-
+| Damage || 10
+|-
 | Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet_recipe.png|width=180px|alt=Basic Bullet Recipe]]
 |}
 
@@ -16,6 +22,12 @@ The simplest type of ammo, launching a single bullet that travels up to 96 block
 {| align="right"
 | colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_bullet.png|width=240px|alt=Magnum Bullet]]
 <div align="center"><h3>Revolver</h3></div>
+|-
+| Blocks per Second || 16
+|-
+| Max Range || 18 Blocks
+|-
+| Damage || 12/10/6
 |-
 | Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet_recipe.png|width=180px|alt=Magnum Bullet Recipe]]
 |}
