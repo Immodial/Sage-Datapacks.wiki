@@ -1,0 +1,24 @@
+== Bullets ==
+Bullets are generally the fastest ammo to load, the least expensive, and deal more minimal damage compared to other types. There are currently only 2 types of bullets in SideIron.
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet.png|width=240px|alt=Basic Bullet]]
+<div align="center"><h3>Revolver</h3></div>
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet_recipe.png|width=180px|alt=Basic Bullet Recipe]]
+|}
+
+=== Basic Bullets ===
+The simplest type of ammo, launching a single bullet that travels up to 96 blocks, hitting a single target and dealing 10 damage.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_bullet.png|width=240px|alt=Magnum Bullet]]
+<div align="center"><h3>Revolver</h3></div>
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet_recipe.png|width=180px|alt=Magnum Bullet Recipe]]
+|}
+
+=== Magnum Bullets ===
+Fires a single shotgun pellet instead of a bullet, making it slower and over only 18 blocks, have damage based on distance travelled, and most importantly, pierce enemies. The pellet deals 12 damage at 3 blocks range, 10 damage at 6 blocks range, and 6 damage from there on.
