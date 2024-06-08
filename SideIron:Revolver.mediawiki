@@ -1,0 +1,14 @@
+{| align="right"
+| colspan="2"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/wiki_revolver.png|width=240px|alt=Bolt-Action Rifle]]
+<div align="center"><h3>Revolver</h3></div>
+|-
+| [[SideIron:Ammo|Ammo]] || 4
+|-
+| Load Time || 1 Second
+|-
+| Ammo Type || [[SideIron:Bullets|Bullets]]
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/wiki_revolver_recipe.png|width=180px|alt=Bolt-Action Rifle]]
+|}
+
+The revolver is the cheapest weapon in SideIron, costing only 10 Iron Ingots, and is the perfect gun for reloading in a pinch.
