@@ -11,7 +11,7 @@ Bullets are generally the fastest ammo to load, the least expensive, and deal mo
 === Basic Bullets ===
 The simplest type of ammo, launching a single bullet that travels up to 96 blocks, hitting a single target and dealing 10 damage.
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 {| align="right"
 | colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_bullet.png|width=240px|alt=Magnum Bullet]]
