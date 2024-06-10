@@ -1,0 +1,14 @@
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/wiki_bolt_rifle.png|width=240px|alt=Bolt-Action Rifle]]
+<div align="center"><h3>Bolt-Action Rifle</h3></div>
+|-
+| [[SideIron:Ammo|Ammo]] || 1
+|-
+| Load Time || 1.75 Second
+|-
+| Ammo Type || [[SideIron:Cartridges|Cartridges]]
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/wiki_bolt_rifle_recipe.png|width=180px|alt=Bolt-Action Rifle Recipe]]
+|}
+
+The bolt-action rifle is by far the simplest gun in SideIron, having no magazine and only a single shot. It is similar to the revolver in that it has a fast reload, but instead focuses on total reload rather than per-bullet 
