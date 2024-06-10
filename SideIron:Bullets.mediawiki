@@ -1,4 +1,3 @@
-== Bullets ==
 Bullets are generally the fastest ammo to load, the least expensive, and deal more minimal damage compared to other types. There are currently only 2 types of bullets in SideIron.
 
 {| align="right"
