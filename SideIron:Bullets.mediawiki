@@ -29,7 +29,7 @@ The simplest type of ammo, launching a single bullet that travels up to 96 block
 |-
 | Damage || 12/10/6
 |-
-| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/basic_bullet_recipe.png|width=180px|alt=Magnum Bullet Recipe]]
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_bullet_recipe.png|width=180px|alt=Magnum Bullet Recipe]]
 |}
 
 === Magnum Bullets ===
