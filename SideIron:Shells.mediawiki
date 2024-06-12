@@ -14,7 +14,7 @@ Shells fire shapes of projectiles instead of singular shots, along with having h
 |}
 
 === Buckshot Shell ===
-Sends 4 pellets with high spread and 1 pellet with perfect aim, making it useable for directly hitting targets or for clearing out hordes.
+Sends 4 pellets with high spread and 1 pellet with perfect aim, making it useable for directly hitting targets or for clearing out hordes. Each pellet deals 12 damage when the enemy is within 3 blocks, 10 damage within 6 blocks, and 6 damage any further than that.
 
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
@@ -32,7 +32,7 @@ Sends 4 pellets with high spread and 1 pellet with perfect aim, making it useabl
 |}
 
 === Slug Shell ===
-Fires 8 low-spread pellets in a diamond shape, best for piercing a long line of targets or breaking an enemy's shield.
+Fires 8 low-spread pellets in a diamond shape, best for piercing a long line of targets or breaking an enemy's shield. Pellets are the same as the ones from Buckshot.
 
 <br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
