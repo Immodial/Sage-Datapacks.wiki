@@ -38,7 +38,7 @@ Fires 8 low-spread pellets in a diamond shape, best for piercing a long line of 
 
 {| align="right"
 | colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/breach_shell.png|width=240px|alt=Slug Shell]]
-<div align="center"><h3>Slug Shell</h3></div>
+<div align="center"><h3>Breach Shell</h3></div>
 |-
 | Blocks per Second || 10
 |-
