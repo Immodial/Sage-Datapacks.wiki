@@ -1,0 +1,53 @@
+Cartridges are fast, long-ranged ammo used in most types of rifles and heavier weapons.
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/piercing_cartridge.png|width=240px|alt=Piercing Cartridge]]
+<div align="center"><h3>Piercing Cartridge</h3></div>
+|-
+| Blocks per Second || 32
+|-
+| Max Range || 112 Blocks
+|-
+| Damage || 12
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/piercing_cartridge_recipe.png|width=180px|alt=Piercing Cartridge Recipe]]
+|}
+
+=== Piercing Cartridge ===
+Pretty self explanatory: Pierces enemies in a straight line, dealing the same damage to each.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_cartridge.png|width=240px|alt=Magnum Cartridge]]
+<div align="center"><h3>Magnum Cartridge</h3></div>
+|-
+| Blocks per Second || 32
+|-
+| Max Range || 32 Blocks
+|-
+| Damage || 15/11/7/5
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/magnum_cartridge_recipe.png|width=180px|alt=Magnum Cartridge Recipe]]
+|}
+
+=== Magnum Cartridge ===
+Works similar to a shotgun pellet in distance falloff, but has higher base damage and doesn't pierce. Deals 15 damage within a 5 block range, 11 within 13 blocks, 7 within 19 blocks, and only 5 damage any further.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/hunting_cartridge.png|width=240px|alt=Hunting Cartridge]]
+<div align="center"><h3>Hunting Cartridge</h3></div>
+|-
+| Blocks per Second || 32
+|-
+| Max Range || Unlimited
+|-
+| Damage || 16
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/hunting_cartridge_recipe.png|width=180px|alt=Hunting Cartridge Recipe]]
+|}
+
+=== Hunting Cartridge ===
+One of the most expensive ammunitions, but is an amazing all-purpose round due to its high damage. Its biggest advantage, however, is the unlimited range that allows you to snipe enemies hundreds of blocks away!
