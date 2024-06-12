@@ -1,0 +1,53 @@
+Shells fire shapes of projectiles instead of singular shots, along with having higher damage at closer range, piercing, and tons of damage against shields.
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/buckshot_shell.png|width=240px|alt=Buckshot Shell]]
+<div align="center"><h3>Buckshot Shell</h3></div>
+|-
+| Blocks per Second || 12
+|-
+| Max Range || 18 Blocks
+|-
+| Damage || 12/10/6
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/buckshot_shell_recipe.png|width=180px|alt=Buckshot Shell Recipe]]
+|}
+
+=== Buckshot Shell ===
+Sends 4 pellets with high spread and 1 pellet with perfect aim, making it useable for directly hitting targets or for clearing out hordes.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/slug_shell.png|width=240px|alt=Slug Shell]]
+<div align="center"><h3>Slug Shell</h3></div>
+|-
+| Blocks per Second || 12
+|-
+| Max Range || 18 Blocks
+|-
+| Damage || 12/10/6
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/slug_shell_recipe.png|width=180px|alt=Slug Shell Recipe]]
+|}
+
+=== Slug Shell ===
+Fires 8 low-spread pellets in a diamond shape, best for piercing a long line of targets or breaking an enemy's shield.
+
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/breach_shell.png|width=240px|alt=Slug Shell]]
+<div align="center"><h3>Slug Shell</h3></div>
+|-
+| Blocks per Second || 10
+|-
+| Max Range || 7.5 Blocks
+|-
+| Damage || 6
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/SideIron/breach_shell_recipe.png|width=180px|alt=Slug Shell Recipe]]
+|}
+
+=== Breach Shell ===
+Same pattern as buckshot with even more spread, but also pierces through soft blocks like wood, leaves, or stone. Can be loaded alongside another type of shell to quickly break a wall and send a flurry of pellets into a building!
