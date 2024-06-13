@@ -1,4 +1,3 @@
-= Frostbite =
 <b>Frostbite adds an in-depth temperature system to make the game more cozy (and dangerous).</b>
 
 There are a few ways to change temperature:
