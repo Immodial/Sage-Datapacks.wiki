@@ -1,4 +1,3 @@
-= SideIron =
 <b>SideIron is a huge overhaul of Minecraft's ranged combat, adding guns to the game!</b>
 
 It currently has 5 weapons, 3 of which have their own models.
