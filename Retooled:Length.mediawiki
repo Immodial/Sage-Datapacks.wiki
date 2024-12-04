@@ -1,0 +1,7 @@
+In Sage, base attack reach is reduced to 2 blocks, but this can be increased based on the Length [[Retooled:Weapon Traits|Trait]] of the 
+weapon you're holding. They are as follows:
+* $${\color{green} \textup{Short Length}}$$ — Default attack reach, meaning weapons with this trait do not add any reach. Applies to Knuckles and non-weapon items.
+* $${\color{green} \textup{Medium Length}}$$ — Vanilla attack reach, 3 blocks. Applies to all tools, swords, and the Mace.
+* $${\color{green} \textup{Long Length}}$$ — Attack reach of 4 blocks, longer than in unmodified Minecraft. Applies to Spears.
+
+Since these also extend your reach of entity interaction, you can actually use a spear to open chest minecarts from further or trade with villagers typically out of reach. While this isn't intended behavior, it is definitely useful.
