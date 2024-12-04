@@ -1,5 +1,5 @@
 Traits compose the unique abilities of weapons and tools, and appear as green text under the item description. Whenever an item has a special ability, it is summarized as one of:
-* $${\color{green} ... \space \textup{Length}}$$ — Appears on all tools and weapons. [[Retooled:Length|Length]] defines your entity reach.
+* $${\color{green} ... \space \textup{Length}}$$ — Appears on all weapons. [[Retooled:Length|Length]] defines your entity reach.
 * $${\color{green} \textup{Forceful}}$$ — Increased knockback, held by shovels and Copper Knuckles.
 * $${\color{green} \textup{Hefty}}$$ — Further increased knockback, 1.5x more powerful than Forceful. Applies to hammers, Obsidian Knuckles, and the Mace.
 * $${\color{green} \textup{Sickle}}$$ — Pulls anything you hit, only on hoes right now.
