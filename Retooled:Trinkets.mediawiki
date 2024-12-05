@@ -1,0 +1,63 @@
+Trinkets are items that grant special abilities while held, generally meant for the offhand. There are currently 4 trinkets added by Sage, but the default Shield and Totem of Undying are also considered trinkets.
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_copper_knuckles.png|width=240px|alt=Copper Knuckles]]
+<div align="center"><h3>Copper Knuckles</h3></div>
+|-
+| [[Retooled:Traits|Unique Trait]] || $${\color{green} \textup{Can Uppercut After a Hit}}$$
+|-
+| Stat Bonuses || None
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_copper_knuckles_recipe.png|width=180px|alt=Copper Knuckles Recipe]]
+|}
+
+===Copper Knuckles===
+The Copper Knuckles are a good [[Retooled:Weapon|Weapon]] on their own, but can also be used as a trinket. By right-clicking after attacking while your target is under invincibility frames, you can perform an Uppercut for an extra 5 damage hit. This refreshes the invincibility frames and (as long as they haven't been knocked out of range) facilitates even more hits. After landing an Uppercut, the enemy also receives Slowness I for 2 seconds.
+
+<br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_obsidian_knuckles.png|width=240px|alt=Obsidian Knuckles]]
+<div align="center"><h3>Obsidian Knuckles</h3></div>
+|-
+| [[Retooled:Traits|Unique Trait]] || $${\color{green} \textup{Can Slam After a Hit}}$$
+|-
+| Stat Bonuses || None
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_obsidian_knuckles_recipe.png|width=180px|alt=Obsidian Knuckles Recipe]]
+|}
+
+===Obsidian Knuckles===
+The Obsidian Knuckles work just like Copper Knuckles, but has almost all effects of the hit buffed. Firstly, it deals an elevated 7 damage using an instant triple-hit of 1 damage each and a 4 damage finisher. Slams also inflict 1 higher level of Slowness, and the multi-hit gives these knuckles extra knockback, which is assisted by the increased range. To distinguish from the Uppercut, a gust of wind is emitted after each Slam (to make it look cooler).
+
+<br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_lapis_seal.png|width=240px|alt=Lapis Seal]]
+<div align="center"><h3>Lapis Seal</h3></div>
+|-
+| [[Retooled:Traits|Unique Trait]] || $${\color{green} \textup{Can Fire Levels as Bolts}}$$
+|-
+| Stat Bonuses || None
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_lapis_seal_recipe.png|width=180px|alt=Lapis Seal Recipe]]
+|}
+
+===Lapis Seal===
+Whenever you use the Lapis Seal, it consumes an XP Level to fire an Enchantment Bolt. This projectile travel 15 blocks, passing through solid surfaces, and deals 1 heart of damage (ignores enchantments) for every tick that it intersects with an entity, propelling them backward and breaking any [[Retooled:Tools#Hammer|Hammerable] blocks.
+
+<br /><br /><br /><br /><br />
+
+{| align="right"
+| colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_breeze_band.png|width=240px|alt=Breeze Band]]
+<div align="center"><h3>Breeze Band</h3></div>
+|-
+| [[Retooled:Traits|Unique Trait]] || $${\color{green} \textup{Can Double Jump}}$$
+|-
+| Stat Bonuses || None
+|-
+| Recipe || [[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_breeze_band_recipe.png|width=180px|alt=Breeze Band Recipe]]
+|}
+
+===Breeze Band===
+Fires a Breeze Charge downward, for free, recharging after landing on the ground. Can be used to jump really high, and if you time it right, stop fall damage. Since the charge moves at a constant speed downwards, falling too fast will cause you to hit the ground before the charge; because of this, you need to fire it before you reach that velocity and hope that you timed it right (and didn't take too big a fall).
