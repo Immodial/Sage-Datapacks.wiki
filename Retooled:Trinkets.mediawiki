@@ -44,9 +44,9 @@ The Obsidian Knuckles work just like Copper Knuckles, but has almost all effects
 |}
 
 ===Lapis Seal===
-Whenever you use the Lapis Seal, it consumes an XP Level to fire an Enchantment Bolt. This projectile travel 15 blocks, passing through solid surfaces, and deals 1 heart of damage (ignores enchantments) for every tick that it intersects with an entity, propelling them backward and breaking any [[Retooled:Tools#Hammer|Hammerable] blocks.
+Whenever you use the Lapis Seal, it consumes an XP Level to fire an Enchantment Bolt. This projectile travel 15 blocks, passing through solid surfaces, and deals 1 heart of damage (ignores enchantments) for every tick that it intersects with an entity, propelling them backward and breaking any [[Retooled:Tools#Hammer|Hammerable]] blocks.
 
-<br /><br /><br /><br /><br />
+<br /><br /><br /><br />
 
 {| align="right"
 | colspan="2" align="center"|[[https://raw.githubusercontent.com/Immodial/Sage-Datapacks/main/Wiki/Retooled/wiki_breeze_band.png|width=240px|alt=Breeze Band]]
