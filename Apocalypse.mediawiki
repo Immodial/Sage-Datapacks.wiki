@@ -1,0 +1,14 @@
+<b>Apocalypse reworks the roles and challenge of different monsters to match the upscaled combat.</b>
+
+List of mob modifications:
+* [[Apocalypse:Zombie|Zombies]]
+* [[Apocalypse:Skeleton|Skeletons]]
+* [[Apocalypse:Creeper|Creepers]]
+* [[Apocalypse:Spider|Spiders]]
+* [[Apocalypse:Iron Golem|Iron Golems]]
+* [[Apocalypse:Phantoms|Phantoms]]
+* [[Apocalypse:Ghast|Ghasts]]
+
+There are also other mechanics that are tweaked:
+* [[Apocalypse:Restful Sleep|Sleeping]]
+* [[Apocalypse:Experience|XP Drops & Jackpots]]
