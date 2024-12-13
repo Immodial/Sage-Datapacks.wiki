@@ -1,0 +1,17 @@
+Zombies individually function similar in combat as vanilla Minecraft, but with the key difference that they no longer burn in sunlight and can always break doors. They also receive the following stat bonuses:
+* 6 Base Armor
+* 45 Block Follow Range
+* 40% Start Reinforcement Chance
+What makes zombies so lethal is their Horde buffs. Every 10 seconds each zombie has a ~4% chance to create another zombie, and will gain buffs at groups in sizes of 3, 6, and 10:
+* 3 Zombies:
+** +4 Armor
+* 6 Zombies:
+** +6 Armor
+** +1 Damage
+** +30% Knockback Resistance
+* 10 Zombies:
+** +9 Armor
+** +3 Damage
+** +2 Knockback
+** +80% Knockback Resistance
+On top of the other bonuses, hordes of 6 or more can break blocks that use a Hoe, Axe, or Shovel. To counter large hordes, build stone houses, light up your battlefield (to prevent zombie reinforcement and horde spawns) and most effectively, light zombies on fire. Once lit, a zombie cannot be put out, and will trail fire along the ground, lighting other zombies. Be careful of any that may have taken your loot, however, since that may be burnt in the process!
