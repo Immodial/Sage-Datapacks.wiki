@@ -1,0 +1,1 @@
+Skeletons are largely unmodified, have larger follow range (now 60) and a 1 in 8 chance to wield a stone sword.
