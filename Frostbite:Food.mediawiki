@@ -1,7 +1,7 @@
 Eating and drinking can change your temperature, which can be essential to surviving certain biomes.
 {|
 | Melon Slice || -500 ||-
-| Beetroot Stew || -200 ||-
+| Beetroot Soup || -200 ||-
 | Rabbit Stew || +800 ||-
 | Mushroom/Suspicious Stew || +200 ||-
 | Pumpkin Pie || +500 ||-
