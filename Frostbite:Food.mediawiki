@@ -1,0 +1,10 @@
+Eating and drinking can change your temperature, which can be essential to surviving certain biomes.
+{|
+| Melon Slice || -500 ||-
+| Beetroot Stew || -200 ||-
+| Rabbit Stew || +800 ||-
+| Mushroom/Suspicious Stew || +200 ||-
+| Pumpkin Pie || +500 ||-
+| Baked Potato || +200
+|}
+Water bottles divide your heat by 4 (doesn't affect cold) and provide 4 seconds of wetness. They are effectively necessary to survive in the nether, since overheating is so common without any breaks to be in water.
