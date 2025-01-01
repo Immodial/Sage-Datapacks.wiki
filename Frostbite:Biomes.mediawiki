@@ -1,0 +1,20 @@
+Biomes are sorted into a set of 6 temperatures:
+{| 
+| Blazing || Desert (day), Badlands (day), Eroded Badlands (day), Beach (day), Warm Ocean, Nether Wastes, Soul Sand Valley, and Basalt Deltas
+|| Blazing Biomes are almost unliveably hot, and require constant wetness and/or cooling with items like Water or Melons (see [[Frostbite:Food|Food Temperatures]]). They reduce your wetness 2 times faster than when in most other biomes, meaning that heat prevention from water bottles is less effective.
+|-
+| Tropical || Jungle, Bamboo Jungle, Sparse Jungle, Savanna, Savanna Plateau, Swamp, Mangrove Swamp, Lukewarm Ocean, Deep Lukewarm Ocean, Wooded Badlands (day), Lush Caves, and Crimson Forest
+|| Tropical Biomes' air will not inherently cause overheating, but sunlight and hot blocks can push you over the edge. Stay in shade and water to keep cool at day, and relax at night.
+|-
+| Neutral || Plains, Forest, Dark Forest, Birch Forest, Old Growth Birch Forest, Flower Forest, Windswept Savanna, Cherry Grove, Mushroom Fields, Sunflower Plains, River, Ocean, Deep Ocean, Dripstone Cave, Deep Dark, and Warped Forest
+|| Neutral Biomes trend towards a medium temperature and are the most livable.
+|-
+| Brisk || Taiga, Old Growth Pine Taiga, Old Growth Spruce Taiga, Windswept Forest, Windswept Hills, Windswept Gravelly Hills, Meadow, Stony Peaks, Stony Shore, Cold Ocean, Deep Cold Ocean, and Wooded Badlands (night), and Beach (night)
+|| Brisk Biomes are chilly but typically livable, only particularly freezing during storms. Set up a campfire or two to stay warm in bad weather and cold nights.
+|-
+| Frigid || Snowy Plains, Snowy Taiga, Snowy Slopes, Snowy Beach, Ice Spikes, Grove, Jagged Peaks, Frozen Peaks, Frozen River, Frozen Ocean, Deep Frozen Ocean, Desert (night), Badlands (night), and Eroded Badlands (night)
+|| Frigid Biomes are difficult to live in, especially at night and when snowed over. Try to keep your feet off cold blocks and make sure not to get wet at all costs! Bring a Matchbox and warm food like Rabbit Stew (see [[Frostbite:Food|Food Temperatures]]) in case you start to freeze.
+|-
+| Void || The End, End Highlands, End Midlands, Small End Islands, End Barrens, and The Void
+|| Void biomes lock your temperature to neutral and reduce your wetness 3 times faster than in any other biome.
+|}
