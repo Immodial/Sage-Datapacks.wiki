@@ -1,0 +1,22 @@
+Blocks, are sorted into 5 Temperatures:
+{| 
+| Molten || Soul Fire & Lava
+|| Molten blocks add 3 heat and reduce wetness by 2. Wetness will protect you from the heat.
+|-
+| Hot || Fire, Soul Campfire, Magma Block
+|| Hot blocks add 2 heat and reduce wetness by 1, and also can be stopped by wetness.
+|-
+| Warm || Sand, Campfire, Redstone Block, Netherrack, Basalt
+|| Warm blocks just add 1 heat to non-wet players.
+|-
+| Chilly || Snow, Ice, & Packed Ice
+|| Removes 2 heat (prevented by 8 insulation) and an additional 1 if you are wet.
+|-
+| Cold || Blue Ice
+|| Removes 2 heat (preventable with 10 insulation) and 2 extra when wet.
+|-
+| Frozen || Powder Snow
+|| Removes 3 heat (preventable with 12 insulation) and 3 more when wet.
+|}
+
+Fires & Campfires have a special property as Hearth Blocks, meaning they add 2 heat to anyone within 2 blocks. While normal fires can't heat you to uncomfortable levels this way, Soul fires will instead consume heat and have no limit to how cold they can make you, including to lethal levels. 
