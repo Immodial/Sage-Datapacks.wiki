@@ -1,13 +1,15 @@
 =[[Home]]=
-====$$\Large{Core \space Packs}$$====
+====$$\Large{Core \space\space\space Packs}$$====
 * [[Retooled]]
 * [[SideIron]]
 * [[Frostbite]]
 * [[Apocalypse]]
+* [[Hellscape]]
 <br>
 ====$$\Large{Experimental}$$====
-* [[Wounded]]
-* [[Hellscape]]
 * [[Amenities]]
-* [[Unrefined]]
+* [[Symbolic]]
+* [[Windings]]
+* [[Journey]]
+* [[Manifold]]
 <br><br><br>
