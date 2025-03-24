@@ -1,5 +1,5 @@
 =[[Home]]=
-====$$\Large{Core \space\space\space Packs}$$====
+====$$\Large{Core \space\space Packs}$$====
 * [[Retooled]]
 * [[SideIron]]
 * [[Frostbite]]
