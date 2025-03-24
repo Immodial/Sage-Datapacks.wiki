@@ -1,0 +1,5 @@
+<b>Hellscape makes the Nether a truly uncompromising dimension, but increases Netherite spawns and adds Pearlescent Ingots.</b>
+
+For info on the new Nether mechanics, see these:
+* [[Hellscape:Radiation|Radiation]]
+* [[Hellscape:Equipment|Equipment]]
